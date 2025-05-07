@@ -1,4 +1,5 @@
 <div align='center'>
+
 # :star2: obsidian.nvim
 </div>
 
