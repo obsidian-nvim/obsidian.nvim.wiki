@@ -25,7 +25,7 @@ and the file `~/my-vault/my-templates-folder/note template.md`:
 Date created: {{date}}
 ```
 
-creating the note `Configuring Neovim.md` and executing `:ObsidianTemplate` will insert
+creating the note `Configuring Neovim.md` and executing `:Obsidian template` will insert
 
 ```markdown
 # Configuring Neovim
