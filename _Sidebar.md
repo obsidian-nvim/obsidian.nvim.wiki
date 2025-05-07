@@ -7,4 +7,4 @@
 
 - [`statusline`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Statusline)
 - [`template`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Template)
-- [`workspaces`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Workspace)
+- [`workspace`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Workspace)
