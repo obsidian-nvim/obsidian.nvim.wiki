@@ -5,5 +5,6 @@
 
 <details>
 <summary><h3>Modules:</h3></summary>
-[templates](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Templates)
+
+- [`templates`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Templates)
 </details>
