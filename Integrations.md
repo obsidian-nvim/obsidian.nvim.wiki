@@ -12,5 +12,9 @@ Close to the idea of community plugins for the app. They work in obsidian vaults
 
 ## General Markdown Utilities
 
-- reanders
+- reanderers, previewers
 - table-mode
+- [otter.nvim](https://github.com/jmbuhr/otter.nvim) get LSP functionality in code blocks
+- [markdowny.nvim](https://github.com/antonk52/markdowny.nvim) keymaps for adding links, bold, italic and inlines
+- [hamidi-dev/org-list.nvim](https://github.com/hamidi-dev/org-list.nvim) orgmode-inspired, cycle through list states, make child parent checkboxes share states.
+ 
