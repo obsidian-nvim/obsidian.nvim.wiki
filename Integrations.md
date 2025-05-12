@@ -6,9 +6,9 @@ Close to the idea of community plugins for the app. They work in obsidian vaults
 
 - **WIP** [calendar.nvim](https://github.com/obsidian-nvim/calendar.nvim) for opening dailies, inserting dates, changing dates.
 - [bulltes.nvim](https://github.com/kaymmm/bullets.nvim) not maintained, will fork it, inserts list markers and renumbers
-- [kanban.nvim](https://github.com/arakkkkk/kanban.nvim/issues/36)
-- [quickadd.nvim](https://github.com/efirlus/quickadd.nvim)
-- [excalidraw.nvim](https://github.com/marcocofano/excalidraw.nvim)
+- [kanban.nvim](https://github.com/arakkkkk/kanban.nvim/issues/36), _not yet vault aware_
+- [quickadd.nvim](https://github.com/efirlus/quickadd.nvim) _not yet vault aware_
+- [excalidraw.nvim](https://github.com/marcocofano/excalidraw.nvim) _not yet vault aware_
 
 ## General Markdown Utilities
 
