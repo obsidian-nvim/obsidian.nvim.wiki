@@ -5,6 +5,18 @@ Autocmd events provide by this plugin follows following conventions
 1. Corresponds to Vim autocmd, like `BufWritePost` in a vault will trigger `ObsidianNoteWritePost`.
 2. Events with the class name should have an instance of that class attached as data, `ObsidianSetWorkspacePost` has a `Workspace` object attached.
 
+## Events
+
+| name                    | triggered by                       |
+| ----------------------- | ---------------------------------- |
+| `ObsidianNoteEnter`     | `BufEnter`                         |
+| `ObsidianNoteLeave`     | `BufLeave`                         |
+| `ObsidianNoteWritePost` | `BufWritePost`                     |
+| `ObsidianNoteWritePre`  | `BufWritePre`                      |
+| `ObsidianNoteWritePre`  | `BufWritePre`                      |
+| `ObsidianNoteWritePre`  | `BufWritePre`                      |
+| `ObsidianWorkspaceSet`  | when you enter or switch workspace |
+
 ## How to use
 
 ```lua
