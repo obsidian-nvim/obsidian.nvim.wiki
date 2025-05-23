@@ -1,8 +1,8 @@
 ## Conventions
 
-Autocmd events provide by this plugin follows following conventions
+Autocmd events provide by this plugin follows following conventions:
 
-1. Corresponds to Vim autocmd, like `BufWritePost` in a vault will trigger `ObsidianNoteWritePost`.
+1. Corresponds to Vim autocmd if reasonable, like `BufWritePost` in a vault will trigger `ObsidianNoteWritePost`.
 2. Events with the class name should have an instance of that class attached as data, `ObsidianSetWorkspacePost` has a `Workspace` object attached.
 
 ## Events
@@ -15,7 +15,7 @@ Autocmd events provide by this plugin follows following conventions
 | `ObsidianNoteWritePre`  | `BufWritePre`                      |
 | `ObsidianNoteWritePre`  | `BufWritePre`                      |
 | `ObsidianNoteWritePre`  | `BufWritePre`                      |
-| `ObsidianWorkspaceSet`  | when you enter or switch workspace |
+| `ObsidianWorkspaceSet`  | When you enter or switch workspace |
 
 ## How to use
 
@@ -45,7 +45,7 @@ vim.api.nvim_create_autocmd("User", {
 })
 ```
 
-### if frontmatter has `spell: false`, turn of spell
+### Turn off spell based on frontmatter
 
 ```lua
 vim.api.nvim_create_autocmd("User", {
