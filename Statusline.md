@@ -3,13 +3,10 @@ To see statusline component similar to the obsidian app, you just need to read t
 If you are using `lualine.nvim`, use:
 
 ```lua
-return {
-  "nvim-lualine/lualine.nvim",
-  opts = {
-    sections = {
-      lualine_x = {
-        "g:obsidian",
-      },
+require("lualine").setup {
+  sections = {
+    lualine_x = {
+      "g:obsidian",
     },
   },
 }
