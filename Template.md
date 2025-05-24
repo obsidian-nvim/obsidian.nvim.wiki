@@ -6,13 +6,13 @@ Substitutions for `{{id}}`, `{{title}}`, `{{path}}`, `{{date}}`, and `{{time}}` 
 For example, with the following configuration
 
 ```lua
-{
+require("obsidian").setup {
   -- other fields ...
 
   templates = {
-      folder = "my-templates-folder",
-      date_format = "%Y-%m-%d-%a",
-      time_format = "%H:%M",
+    folder = "my-templates-folder",
+    date_format = "%Y-%m-%d-%a",
+    time_format = "%H:%M",
   },
 }
 ```
@@ -25,7 +25,7 @@ and the file `~/my-vault/my-templates-folder/note template.md`:
 Date created: {{date}}
 ```
 
-creating the note `Configuring Neovim.md` and executing `:Obsidian template` will insert
+Creating the note `Configuring Neovim.md` and executing `:Obsidian template` will insert the following above the cursor position.
 
 ```markdown
 # Configuring Neovim
@@ -33,18 +33,17 @@ creating the note `Configuring Neovim.md` and executing `:Obsidian template` wil
 Date created: 2023-03-01-Wed
 ```
 
-above the cursor position.
-
 You can also define custom template substitutions with the configuration field `templates.substitutions`. For example, to automatically substitute the template variable `{{yesterday}}` when inserting a template, you could add this to your config:
 
 ```lua
-{
--- other fields ...
-templates = {
-  substitutions = {
-    yesterday = function()
-      return os.date("%Y-%m-%d", os.time() - 86400)
-    end
-  }
+require("obsidian").setup {
+  -- other fields ...
+  templates = {
+    substitutions = {
+      yesterday = function()
+        return os.date("%Y-%m-%d", os.time() - 86400)
+      end,
+    },
+  },
 }
 ```
