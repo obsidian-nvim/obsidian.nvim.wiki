@@ -9,7 +9,8 @@
 
 ### Modules:
 
-- [`statusline`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Statusline)
-- [`template`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Template)
-- [`workspace`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Workspace)
+- [`Open`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Open)
+- [`Statusline`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Statusline)
+- [`Template`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Template)
+- [`Workspace`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Workspace)
 
