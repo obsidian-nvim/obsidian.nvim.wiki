@@ -4,8 +4,8 @@
 
 </div>
 
-- [`Integrations`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Integrations)
 - [`Autocmds`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Autocmds)
+- [`Integrations`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Integrations)
 
 ### Modules:
 
