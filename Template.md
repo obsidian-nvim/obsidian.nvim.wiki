@@ -64,7 +64,7 @@ yesterday = function(ctx)
 end
 ```
 
-### Type Definitions
+### Context Types
 
 ```lua
 ---@alias obsidian.TemplateContext obsidian.InsertTemplateContext | obsidian.CloneTemplateContext
