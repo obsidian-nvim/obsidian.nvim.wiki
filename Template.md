@@ -33,6 +33,8 @@ Creating the note `Configuring Neovim.md` and executing `:Obsidian template` wil
 Date created: 2023-03-01-Wed
 ```
 
+## Substitutions
+
 You can also define custom template substitutions with the configuration field `templates.substitutions`. For example, to automatically substitute the template variable `{{yesterday}}` when inserting a template, you could add this to your config:
 
 ```lua
