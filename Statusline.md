@@ -18,7 +18,7 @@ You can also turn it off or reformat the string in the statusline module:
 
 ```lua
 require("obsdian").setup {
-  statueline = {
+  statusline = {
     enabled = false, -- turn it off
     format = "{{backlinks}} backlinks  {{properties}} properties  {{words}} words  {{chars}} chars", -- works like the template system
   },
