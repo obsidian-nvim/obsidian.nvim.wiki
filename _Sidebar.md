@@ -4,6 +4,7 @@
 
 </div>
 
+- [`Keymaps`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Keymaps)
 - [`Autocmds`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Autocmds)
 - [`Integrations`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Integrations)
 
