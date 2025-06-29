@@ -7,6 +7,7 @@
 - [`Keymaps`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Keymaps)
 - [`Autocmds`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Autocmds)
 - [`Integrations`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Integrations)
+- [`Scripting`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Scripting)
 
 ### Modules:
 
@@ -15,4 +16,3 @@
 - [`Tag`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Tag)
 - [`Template`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Template)
 - [`Workspace`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Workspace)
-
