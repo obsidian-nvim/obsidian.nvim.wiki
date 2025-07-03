@@ -1,4 +1,4 @@
-## Deprecation warning
+## Deprecation note
 
 migrate from `ObsidianExtractNote` to `Obsidian extract_note`
 
