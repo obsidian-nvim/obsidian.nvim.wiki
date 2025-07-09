@@ -90,3 +90,50 @@ end
 ---@field destination_path obsidian.Path The path the cloned template will be written to.
 ---@field partial_note obsidian.Note The note being written.
 ```
+
+## Customizations
+
+You can specify _per-template_ behavior using the `templates.customizations` configuration field. You may want to do this if you want to:
+
+1. Control which directory a new note is placed in based on the template you used to create it
+
+You might want all of your notes created using your `meeting.md` template to go to `{vault_root}/jobs/my-job/meetings/`
+
+```lua
+require("obsidian").setup {
+  -- other fields ...
+  templates = {
+    customizations = {
+      meeting = {
+        notes_subdir = "jobs/my-job/meetings"
+      }
+    },
+  },
+}
+```
+
+2. Control the ID generated for notes based on the template you used to create it
+
+For example, rather than a default, Zettelkasten-style note for prominent people you want to study, you could opt for a simpler ID:
+
+```
+meeting = {
+-- This function currently only receives the note title as an input
+  note_id_func = function(title)
+    if title == nil then
+      return nil
+    end
+
+    local name = title:gsub(" ", "-"):gsub("[^A-Za-z0-9-]", ""):lower()
+    return name -- "Hulk Hogan" → "hulk-hogan"
+  end,
+}
+
+### Full Type Annotation
+
+```lua
+---@class obsidian.config.CustomTemplateOpts
+---
+---@field notes_subdir? string
+---@field note_id_func? (fun(title: string|?): string)
+```
