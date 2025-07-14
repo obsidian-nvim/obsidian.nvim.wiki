@@ -15,7 +15,7 @@
 
 - [`Footer`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Footer)
 - [`Open`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Open)
-- [`Statusline`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Statusline)
+- [`Statusline (deprecated)`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Statusline)
 - [`Tag`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Tag)
 - [`Template`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Template)
 - [`Workspace`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Workspace)
