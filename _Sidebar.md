@@ -13,6 +13,7 @@
 
 ### Modules:
 
+- [`Footer`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Footer)
 - [`Open`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Open)
 - [`Statusline`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Statusline)
 - [`Tag`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Tag)
