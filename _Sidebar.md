@@ -5,10 +5,10 @@
 </div>
 
 - [`Autocmds`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Autocmds)
-- [`Obsidian` commands](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Obsidian-commands)
 - [`Keymaps`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Keymaps)
 - [`Images`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Images)
 - [`Integrations`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Integrations)
+- [`Obsidian commands`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Obsidian-commands)
 - [`Scripting`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Scripting)
 
 ### Modules:
