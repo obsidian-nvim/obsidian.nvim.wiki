@@ -1,3 +1,7 @@
+> [!Warning]
+> Deprecated in favor of
+> [`Footer`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Footer).
+
 To see statusline component similar to the obsidian app, you just need to read the global variable `vim.g.obsidian` to get a formatted text.
 
 If you are using `lualine.nvim`, use:
