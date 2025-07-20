@@ -11,7 +11,9 @@ So that your command shows up in the command completion/menu.
 ├── lua
 │   └── obsidian
 │       └── commands
-│           └── map.lua # command name your want to add
+│           └── map.lua # command name your want to add, should be minimal, requires the logic from map module
+│   └── map
+│       └── init.lua # actual logic
 ├── plugin
 │   └── map.lua # register your command here
 └── README.md
