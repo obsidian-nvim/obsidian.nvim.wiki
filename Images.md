@@ -1,3 +1,5 @@
+## Viewing
+
 The only image viewing backend that is well tested and supported is [snacks.image](https://github.com/folke/snacks.nvim/blob/main/docs/image.md)
 
 For proper image path resolving, add the following snippet to your snacks config, it will only effect markdown files in your vault:
@@ -15,6 +17,17 @@ require("snacks").setup {
 ```
 
 Then you are good to go.
+
+## Change image save location
+
+Option for image attachment location is `opts.attachments.img_folder`
+
+1. for vault root, set it to `/`.
+2. for fixed folder, set it to `/foler-name`.
+3. for same folder as current file, set it to `./`
+4. for sub folder in current folder, set it to `./folder-name`
+
+
 
 ## Change insert text
 
