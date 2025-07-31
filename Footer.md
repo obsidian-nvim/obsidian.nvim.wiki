@@ -2,7 +2,7 @@ By default, `obsidian.nvim` displays footer similar to the obsidian app.
 You can change the footer options as below:
 
 ```lua
-require("obsdian").setup {
+require("obsidian").setup {
   footer = {
     enabled = false, -- turn it off
     separator = false, -- turn it off
