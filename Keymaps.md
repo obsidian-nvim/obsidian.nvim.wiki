@@ -39,3 +39,26 @@ vim.api.nvim_create_autocmd("User", {
 ```
 
 Or with the callback module like above.
+
+
+## Motion functions
+
+For now this plugin provides two functions, `smart_action` and `nav_link`, for example, to remap latter, do:
+
+```lua
+require("obsidian").setup {
+    callbacks = {
+        enter_note = function(_, note)
+            vim.keymap.set("n", "<Tab>", function () require("obsidian.api").nav_link("next") end, {
+                buffer = note.bufnr,
+                desc = "Go to next link"
+            })
+            vim.keymap.set("n", "<S-Tab>", function () require("obsidian.api").nav_link("prev") end, {
+                buffer = note.bufnr,
+                desc = "Go to previous link"
+            })
+        end
+    },
+
+}
+```
