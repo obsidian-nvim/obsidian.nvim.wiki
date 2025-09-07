@@ -41,9 +41,23 @@ vim.api.nvim_create_autocmd("User", {
 Or with the callback module like above.
 
 
-## Motion functions
+## Action functions
 
-For now this plugin provides two functions, `smart_action` and `nav_link`, for example, to remap latter, do:
+The plugin provides the following remappable functions:
+
+- `smart_action`
+    - If cursor is on a link, follow the link
+    - If cursor is on a tag, show all notes with that tag in a picker
+    - If cursor is on a checkbox, toggle the checkbox
+    - If cursor is on a heading, cycle the fold of that heading
+- `nav_link ["next"|"prev"]`
+    - Will navigate cursor to next valid link in the buffer
+- `set_checkbox [state]`
+    - If cursor is on a checkbox, set the state to the parameter given
+    - If cursor is on a checkbox and no parameter was given, set the state to the next input
+    - Note: Either given state or next input will have to be a valid choice in `Obsidian.ui.checkboxes` (if you didn't specify any you can check the [README configuration](https://github.com/obsidian-nvim/obsidian.nvim?tab=readme-ov-file#%EF%B8%8F-configuration) for the default list of them)
+
+Example with remapping `nav_link`:
 
 ```lua
 require("obsidian").setup {
