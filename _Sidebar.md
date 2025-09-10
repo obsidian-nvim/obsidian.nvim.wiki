@@ -6,6 +6,8 @@
 
 - [`Autocmds`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Autocmds)
 - [`Commands`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Commands)
+- [`Folding`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Folding)
+- [`Extensions`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Extensions)
 - [`Keymaps`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Keymaps)
 - [`Images`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Images)
 - [`Integrations`](https://github.com/obsidian-nvim/obsidian.nvim/wiki/Integrations)

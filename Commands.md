@@ -1,6 +1,7 @@
 ## Deprecation of legacy commands
 
 Currently commands are available in two formats, for example:
+
 - `ObsidianExtractNote` (legacy format)
 - `Obsidian extract_note`
 
@@ -10,7 +11,7 @@ Currently commands are available in two formats, for example:
 You can clean the `Obsidian` namespace by passing the following into the setup function:
 
 ```lua
-require"obsidian".setup {
-   legacy_commands = false
-}
+require("obsidian").setup({
+   legacy_commands = false,
+})
 ```

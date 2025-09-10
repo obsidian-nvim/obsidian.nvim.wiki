@@ -21,10 +21,10 @@ So that your command shows up in the command completion/menu.
 
 ```lua
 return {
-	"obsidian-nvim/obsidian.nvim",
-	dependencies = {
-		"your/plugin", -- makes sure your plugin loads first
-	},
+   "obsidian-nvim/obsidian.nvim",
+   dependencies = {
+      "your/plugin", -- makes sure your plugin loads first
+   },
 }
 ```
 
