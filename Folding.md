@@ -7,9 +7,8 @@ This plugin will not override your fold options. There's two recommended ways to
 In a `FileType` autocmd, or in your `ftplugin/markdown.lua`
 
 ```lua
-vim.wo.foldexpr = "MarkdownFold()"
+vim.wo.foldexpr = "v:lua.vim.treesitter.foldexpr()"
 vim.wo.foldmethod = "expr"
-vim.wo.foldtext = "MarkdownFoldText()"
 ```
 
 ### Vim ftplugin folding
