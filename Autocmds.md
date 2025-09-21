@@ -13,8 +13,6 @@ Autocmd events provide by this plugin follows following conventions:
 | `ObsidianNoteLeave`     | `BufLeave`                         |
 | `ObsidianNoteWritePost` | `BufWritePost`                     |
 | `ObsidianNoteWritePre`  | `BufWritePre`                      |
-| `ObsidianNoteWritePre`  | `BufWritePre`                      |
-| `ObsidianNoteWritePre`  | `BufWritePre`                      |
 | `ObsidianWorkspaceSet`  | When you enter or switch workspace |
 
 ## How to use
