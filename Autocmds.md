@@ -1,19 +1,23 @@
+---
+id: Autocmds
+tags: []
+---
+
 ## Conventions
 
 Autocmd events provide by this plugin follows following conventions:
 
-1. Corresponds to Vim autocmd if reasonable, like `BufWritePost` in a vault will trigger `ObsidianNoteWritePost`.
-2. Events with the class name should have an instance of that class attached as data, `ObsidianSetWorkspacePost` has a `Workspace` object attached.
+- Corresponds to Vim autocmd if reasonable, like `BufWritePost` in a vault will trigger `ObsidianNoteWritePost`.
 
 ## Events
 
-| name                    | triggered by                       |
-| ----------------------- | ---------------------------------- |
-| `ObsidianNoteEnter`     | `BufEnter`                         |
-| `ObsidianNoteLeave`     | `BufLeave`                         |
-| `ObsidianNoteWritePost` | `BufWritePost`                     |
-| `ObsidianNoteWritePre`  | `BufWritePre`                      |
-| `ObsidianWorkspaceSet`  | When you enter or switch workspace |
+| name                    | triggered by                       | data               |
+| ----------------------- | ---------------------------------- | ------------------ |
+| `ObsidianNoteEnter`     | `BufEnter`                         |                    |
+| `ObsidianNoteLeave`     | `BufLeave`                         |                    |
+| `ObsidianNoteWritePost` | `BufWritePost`                     |                    |
+| `ObsidianNoteWritePre`  | `BufWritePre`                      |                    |
+| `ObsidianWorkspaceSet`  | When you enter or switch workspace | `workspace` object |
 
 ## How to use
 
@@ -21,7 +25,7 @@ Autocmd events provide by this plugin follows following conventions:
 vim.api.create_autocmd("User", {
    pattern = "ObsidianNoteEnter",
    callback = function(ev)
-      local note = ev.data.note
+      local note = require("obsidian.note").from_buffer(ev.buf)
       --- anything you want to do
    end,
 })
@@ -49,7 +53,7 @@ vim.api.nvim_create_autocmd("User", {
 vim.api.nvim_create_autocmd("User", {
    pattern = "ObsidianNoteEnter",
    callback = function(ev)
-      local note = ev.data.note
+      local note = require("obsidian.note").from_buffer(ev.buf)
       if note and note.metadata and note.metadata.spell == false then
          vim.wo.spell = false
       end
