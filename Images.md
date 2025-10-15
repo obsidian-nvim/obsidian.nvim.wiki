@@ -38,7 +38,7 @@ You can override the default behavior, for example to always use markdown use th
 ```lua
 require("obsidian").setup({
    attachments = {
-      image_text_func = function(path)
+      img_text_func = function(path)
          local name = vim.fs.basename(tostring(path))
          local encoded_name = require("obsidian.util").urlencode(name)
          return string.format("![%s](%s)", name, encoded_name)
