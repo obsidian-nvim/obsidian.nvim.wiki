@@ -17,7 +17,7 @@ Or with the callback module:
 ```lua
 require("obsidian").setup({
    callbacks = {
-      enter_note = function(_, note)
+      enter_note = function(note)
          vim.keymap.set("n", "<leader>ch", "<cmd>Obsidian toggle_checkbox<cr>", {
             buffer = note.bufnr,
             desc = "Toggle checkbox",
@@ -61,7 +61,7 @@ Example with remapping `nav_link`:
 ```lua
 require("obsidian").setup({
    callbacks = {
-      enter_note = function(_, note)
+      enter_note = function(note)
          vim.keymap.set("n", "<Tab>", function()
             require("obsidian.api").nav_link("next")
          end, {
