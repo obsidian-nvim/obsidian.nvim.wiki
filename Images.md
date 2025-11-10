@@ -4,6 +4,8 @@ The only image viewing backend that is well tested and supported is [snacks.imag
 
 For proper image path resolving, add the following snippet to your snacks config, it will only effect markdown files in your vault:
 
+(_API could could change in the future_)
+
 ```lua
 require("snacks").setup({
    image = {
