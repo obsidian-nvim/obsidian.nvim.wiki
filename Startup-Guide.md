@@ -10,4 +10,3 @@ Think of it in two ways:
 ## Minimal Initial Steps
 
 **TODO**
-
