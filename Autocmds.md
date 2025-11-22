@@ -1,8 +1,3 @@
----
-id: Autocmds
-tags: []
----
-
 ## Conventions
 
 Autocmd events provide by this plugin follows following conventions:
