@@ -8,3 +8,4 @@ TODO: list all the things that you need to migrate
 
 1. `legacy commands` will be removed, along with `ObsidianQuickSwitch` style commands.
 2. completion will only be triggered by `[[` for both markdown and wiki links, like obsidian app, it will be less intrusive for typing.
+3. [UI module will be removed in the future, and it is recommend to use dedicated markdown render plugins](https://github.com/orgs/obsidian-nvim/discussions/491)
