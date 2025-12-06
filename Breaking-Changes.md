@@ -1,4 +1,4 @@
-TODO: list all the things that you need to migrate
+<!-- TODO: list all the things that you need to migrate -->
 
 1. Follow any warning that pops up when you enter neovim. We group config options more logically to have better docs and improve feature accessibility.
 2. All the functions in the `callback` section, the first argument `client` is removed, e.g. `opts.callback.enter_note(client, note)` -> `opts.callback.enter_note(note)`.
