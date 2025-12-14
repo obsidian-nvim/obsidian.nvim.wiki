@@ -5,7 +5,7 @@ tags: []
 
 ## Create new mapping
 
-See: [Autocmds](./Autocmds.md)
+See: [Autocmds](Autocmds.md)
 
 ```lua
 vim.api.nvim_create_autocmd("User", {
