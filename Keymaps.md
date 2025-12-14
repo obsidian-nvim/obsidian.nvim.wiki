@@ -1,11 +1,6 @@
----
-id: Keymaps
-tags: []
----
-
 ## Create new mapping
 
-See: [Autocmds](Autocmds.md)
+See: [[Autocmds]]
 
 ```lua
 vim.api.nvim_create_autocmd("User", {
