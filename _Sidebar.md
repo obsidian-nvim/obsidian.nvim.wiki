@@ -4,20 +4,20 @@
 
 </div>
 
-- [[`Autocmds`]]
-- [[`Commands`]]
-- [[`Folding`]]
-- [[`Extensions`]]
-- [[`Keymaps`]]
-- [[`Images`]]
-- [[`Integrations`]]
-- [[`Scripting`]]
+- [[Autocmds]]
+- [[Commands]]
+- [[Folding]]
+- [[Extensions]]
+- [[Keymaps]]
+- [[Images]]
+- [[Integrations]]
+- [[Scripting]]
 
 ### Modules:
 
-- [[`Footer`]]
-- [[`Open`]]
-- [[`Statusline`]]
-- [[`Tag`]]
-- [[`Template`]]
-- [[`Workspace`]]
+- [[Footer]]
+- [[Open]]
+- [[Statusline]]
+- [[Tag]]
+- [[Template]]
+- [[Workspace]]
