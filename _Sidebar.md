@@ -17,7 +17,7 @@
 
 - [[Footer]]
 - [[Open]]
-- [[Statusline]]
 - [[Tag]]
 - [[Template]]
 - [[Workspace]]
+- [[Statusline]] (deprecated)

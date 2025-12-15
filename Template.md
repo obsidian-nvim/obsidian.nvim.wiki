@@ -1,3 +1,7 @@
+[[#Options]]
+
+## Usage
+
 To insert a template in the current note, run the command `:Obsidian template`. This will open a list of available templates in your templates folder with your preferred picker. Select a template and hit `<CR>` to insert.
 
 To create a new note from a template, run the command `:Obsidian new_from_template`. This will prompt you for an optional path for the new note and will open a list of available templates in your templates folder with your preferred picker. Select a template and hit `<CR>` to create the new note with the selected template.
@@ -147,3 +151,17 @@ biography = {
 ---@field note_id_func? (fun(title: string|?): string)
 ```
 
+## Options
+
+```lua
+---@class obsidian.config.TemplateOpts
+---
+---@field folder string|obsidian.Path|?
+---@field date_format string|?
+---@field time_format string|?
+--- A map for custom variables, the key should be the variable and the value a function.
+--- Functions are called with obsidian.TemplateContext objects as their sole parameter.
+--- See: https://github.com/obsidian-nvim/obsidian.nvim/wiki/Template#substitutions
+---@field substitutions table<string, (fun(ctx: obsidian.TemplateContext):string)|(fun(): string)|string>|?
+---@field customizations table<string, obsidian.config.CustomTemplateOpts>|?
+```

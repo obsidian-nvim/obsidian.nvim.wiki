@@ -13,3 +13,14 @@ require("obsidian").setup({
    },
 })
 ```
+
+## Options
+
+```lua
+---@class obsidian.config.FooterOpts
+---
+---@field enabled? boolean
+---@field format? string
+---@field hl_group? string
+---@field separator? string|false Set false to disable separator; set an empty string to insert a blank line separator.
+```
