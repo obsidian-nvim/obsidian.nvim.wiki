@@ -4,6 +4,8 @@
 
 </div>
 
+### Topics
+
 - [[Autocmds]]
 - [[Commands]]
 - [[Folding]]
@@ -12,10 +14,14 @@
 - [[Images]]
 - [[Integrations]]
 - [[Scripting]]
+- [[Startup-Guide]]
+- [[Recipes]]
 
 ### Modules:
 
+- [[Checkbox]]
 - [[Footer]]
+- [[Frontmatter]]
 - [[Open]]
 - [[Tag]]
 - [[Template]]

@@ -7,7 +7,7 @@ vim.api.nvim_create_autocmd("User", {
    pattern = "ObsidianNoteEnter",
    callback = function(ev)
       vim.keymap.set("n", "<leader>ch", "<cmd>Obsidian toggle_checkbox<cr>", {
-         buffer = ev.buf,
+         buffer = true,
          desc = "Toggle checkbox",
       })
    end,
@@ -21,7 +21,7 @@ require("obsidian").setup({
    callbacks = {
       enter_note = function(note)
          vim.keymap.set("n", "<leader>ch", "<cmd>Obsidian toggle_checkbox<cr>", {
-            buffer = note.bufnr,
+            buffer = true,
             desc = "Toggle checkbox",
          })
       end,
@@ -35,8 +35,8 @@ require("obsidian").setup({
 vim.api.nvim_create_autocmd("User", {
    pattern = "ObsidianNoteEnter",
    callback = function(ev)
-      vim.keymap.del("n", "<CR>", { buffer = ev.buf })
-      vim.keymap.set("n", "<leader><CR>", require("obsidian.api").smart_action, { buffer = ev.buf })
+      vim.keymap.del("n", "<CR>", { buffer = true })
+      vim.keymap.set("n", "<leader><CR>", require("obsidian.api").smart_action, { buffer = true })
    end,
 })
 ```
@@ -68,13 +68,13 @@ require("obsidian").setup({
          vim.keymap.set("n", "<Tab>", function()
             require("obsidian.api").nav_link("next")
          end, {
-            buffer = note.bufnr,
+            buffer = true,
             desc = "Go to next link",
          })
          vim.keymap.set("n", "<S-Tab>", function()
             require("obsidian.api").nav_link("prev")
          end, {
-            buffer = note.bufnr,
+            buffer = true,
             desc = "Go to previous link",
          })
       end,
