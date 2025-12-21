@@ -1,6 +1,8 @@
 ## Customizing Links
 
-Default `opts.link.wiki` is a function that gets a options table as follows and outputs a wiki link in the form of `[[foo-bar|Foo Bar]]`, where the former part is the file basename without suffix, and latter is the label extracted from the note object.
+Default `opts.link.wiki` and `opts.link.markdown` accept a function that gets an options table and outputs.
+
+Default wiki link in the form of `[[foo-bar|Foo Bar]]`, where the former part is the file basename without suffix, and latter is the label extracted from the note object.
 
 ```lua
 ---@class obsidian.link.LinkCreationOpts
