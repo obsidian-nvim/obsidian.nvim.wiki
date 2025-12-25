@@ -18,11 +18,11 @@ Autocmd events provide by this plugin follows following conventions:
 
 ```lua
 vim.api.create_autocmd("User", {
-   pattern = "ObsidianNoteEnter",
-   callback = function(ev)
-      local note = require("obsidian.note").from_buffer(ev.buf)
-      --- anything you want to do
-   end,
+  pattern = "ObsidianNoteEnter",
+  callback = function(ev)
+    local note = require("obsidian.note").from_buffer(ev.buf)
+    --- anything you want to do
+  end,
 })
 ```
 
@@ -32,13 +32,13 @@ vim.api.create_autocmd("User", {
 
 ```lua
 vim.api.nvim_create_autocmd("User", {
-   pattern = "ObsidianNoteWritePost",
-   callback = function(ev)
-      require("conform").format({
-         bufnr = ev.buf,
-         formatters = { "prettier", "injected" },
-      })
-   end,
+  pattern = "ObsidianNoteWritePost",
+  callback = function(ev)
+    require("conform").format {
+      bufnr = ev.buf,
+      formatters = { "prettier", "injected" },
+    }
+  end,
 })
 ```
 
@@ -46,12 +46,12 @@ vim.api.nvim_create_autocmd("User", {
 
 ```lua
 vim.api.nvim_create_autocmd("User", {
-   pattern = "ObsidianNoteEnter",
-   callback = function(ev)
-      local note = require("obsidian.note").from_buffer(ev.buf)
-      if note and note.metadata and note.metadata.spell == false then
-         vim.wo.spell = false
-      end
-   end,
+  pattern = "ObsidianNoteEnter",
+  callback = function(ev)
+    local note = require("obsidian.note").from_buffer(ev.buf)
+    if note and note.metadata and note.metadata.spell == false then
+      vim.wo.spell = false
+    end
+  end,
 })
 ```

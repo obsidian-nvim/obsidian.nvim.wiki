@@ -9,9 +9,9 @@
 ---Whether to create new checkbox on paragraphs
 ---@field create_new? boolean
 checkbox = {
-   enabled = true,
-   create_new = true,
-   order = { " ", "~", "!", ">", "x" },
+  enabled = true,
+  create_new = true,
+  order = { " ", "~", "!", ">", "x" },
 }
 ```
 
