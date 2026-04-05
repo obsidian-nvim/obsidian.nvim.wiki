@@ -1,11 +1,13 @@
-[Options](#Options)
+- [Link Format](#link-format)
+- [Link Style](#link-style)
+- [Link Rename](#link-rename)
+- [Options](#options)
 
 ## Link Format
 
 `opts.link.format` defaults to `"shortest"` like obsidian app, valid values:
 
 - `shortest`: shortest file path when possible.
-  - NOTE: obsidian app use its internal cache to disambiguate link paths, since this plugin don't currently have that, this option basically means using the stem of a note path as path of the link.
 - `relative`: relative path from the current note file.
 - `absolute`: vault-relative absolute path.
 
@@ -88,6 +90,10 @@ require("obsidian").setup {
 }
 ```
 
+## Link Rename
+
+See [LSP rename](LSP.md#rename)
+
 ## Options
 
 ```lua
@@ -97,8 +103,10 @@ require("obsidian").setup {
 ---@class obsidian.config.LinkOpts
 ---@field style? obsidian.link.LinkStyle
 ---@field format? obsidian.link.LinkFormat
+---@field auto_update? boolean
 link = {
   style = "wiki",
   format = "shortest",
+  auto_update = false,
 }
 ```
