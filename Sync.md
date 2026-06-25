@@ -76,6 +76,7 @@ The default sync highlight groups are:
 - `ObsidianSyncSynced` linked to `DiagnosticOk`
 - `ObsidianSyncSyncing` linked to `DiagnosticWarn`
 - `ObsidianSyncPaused` linked to `DiagnosticInfo`
+- `ObsidianSyncError` linked to `DiagnosticError`
 
 You can override them in your config like this:
 
@@ -83,6 +84,7 @@ You can override them in your config like this:
 vim.api.nvim_set_hl(0, "ObsidianSyncSynced", { fg = "#98c379" })
 vim.api.nvim_set_hl(0, "ObsidianSyncSyncing", { fg = "#e5c07b" })
 vim.api.nvim_set_hl(0, "ObsidianSyncPaused", { fg = "#61afef" })
+vim.api.nvim_set_hl(0, "ObsidianSyncError", { fg = "#e06c75" })
 ```
 
 ## Sync Settings
@@ -144,6 +146,16 @@ If you use neovim exclusively (no Obsidian desktop app), `configs = nil` is fine
 ---
 ---@field enabled? boolean
 ---
+---Which backend to use. Built-in: "obsidian" (obsidian-headless CLI).
+---Custom backends can be added with `require("obsidian.sync").register(name, backend)`.
+---@field backend? string
+---
+---When to run a sync.
+--- - "continuous": keep a long-running sync process (default for obsidian backend).
+--- - "on_write": run a one-shot sync (debounced) after each note save.
+--- - "manual": only sync via :Obsidian sync start or explicit calls.
+---@field trigger? "continuous"|"on_write"|"manual"
+---
 ---Sync mode: bidirectional (default), pull-only (only download, ignore local changes), or mirror-remote (only download, revert local changes)
 ---@field mode? "bidirectional"|"pull-only"|"mirror-remote"
 ---
@@ -166,6 +178,8 @@ If you use neovim exclusively (no Obsidian desktop app), `configs = nil` is fine
 ---@field device_name? string
 sync = {
   enabled = false,
+  backend = "obsidian",
+  trigger = "continuous",
   mode = nil,
   conflict_strategy = "merge",
   file_types = { "image", "audio", "video", "pdf", "unsupported" },
