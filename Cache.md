@@ -12,14 +12,15 @@ require("obsidian").setup {
 
 The default backend is `json`. It writes a cache file under Neovim's cache directory and reuses it between sessions. You do not need to set `backend = "json"` unless you want to be explicit.
 
-At the moment, the cache is used for `:Obsidian quick_switch`. When enabled, quick switch reads note names and aliases from the cache instead of asking the picker to scan the vault each time.
+The cache is used for `:Obsidian quick_switch` and vault-wide heading completion (`[[##query`). When enabled, these features query cached metadata instead of scanning and parsing the vault for each request.
 
 ## What Gets Cached
 
 The cache stores note metadata that helps `quick_switch` build picker entries:
 
 - note path
-- aliases
+- note ID and aliases
+- headings (original text, normalized anchor, level, and line)
 - tags
 - frontmatter properties
 - outgoing links
@@ -53,11 +54,20 @@ Each vault gets its own cache file.
 
 ## How Updates Work
 
-On startup, `obsidian.nvim` checks the vault for supported Markdown files and updates entries whose modification time or size changed.
+On startup, `obsidian.nvim` checks the vault for supported Markdown files and updates entries whose modification time (including nanoseconds) or size changed.
+Persisted entries are not exposed to queries until this validation finishes.
 
-While Neovim is running, file watch events update the cache when notes are created, changed, deleted, or renamed.
+LSP `textDocument/didSave` notifications refresh saved notes immediately. Plugin-initiated moves, renames, and deletes update the cache directly, while file watch events cover external changes.
 
 The cache follows your existing `file.ignore_filters` setting.
+
+To force a full rescan after external changes or suspected stale data, run:
+
+```vim
+:Obsidian rebuild_cache
+```
+
+The command reparses every supported note, removes entries for missing files, and flushes the rebuilt cache immediately.
 
 ## Backends
 
@@ -85,5 +95,5 @@ A store implements `get(key)`, `all()`, `put(key, row)`, and `delete(key)`. `flu
 
 ## Limitations
 
-- The cache currently powers `:Obsidian quick_switch` only.
+- The cache currently powers `:Obsidian quick_switch` and vault-wide heading completion.
 - Running several Neovim instances on the same vault can cause cache updates to race.
